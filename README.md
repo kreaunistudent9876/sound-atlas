@@ -4,9 +4,9 @@ An interactive visual explorer for 2,000 environmental sounds. Each clip becomes
 arrange the tiles four ways, click one to hear it, and see its nearest neighbours under four different
 representations.
 
-**Student:** Ananya [add surname and ID] · Krea University · Visual AI, Visual Intelligence Studio mini project  
+**Student:** Ananya Dhoke SIASUG23-0037 · Krea University · Visual AI, Visual Intelligence Studio mini project  
 **Report:** [report/Visual_Data_Exploration_Report.pdf](report/Visual_Data_Exploration_Report.pdf)  
-**Video:** [add YouTube link]
+**Video:** https://youtu.be/iZfBDfKE2oA
 
 ![Similarity map](assets/grid_map_yamnet.png)
 
