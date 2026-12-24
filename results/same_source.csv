@@ -1,0 +1,5 @@
+representation,p1_excluding_same_source,p1_including_same_source,sibling_is_top1
+yamnet,0.8495,0.876,0.5371069182389937
+resnet18,0.562,0.6685,0.5106918238993711
+mfcc,0.4115,0.513,0.39748427672955977
+hog,0.2965,0.356,0.21509433962264152

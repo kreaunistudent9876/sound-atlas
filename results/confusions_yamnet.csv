@@ -1,0 +1,16 @@
+query,retrieved,neighbour_count
+washing_machine,vacuum_cleaner,48
+helicopter,airplane,40
+mouse_click,can_opening,34
+sneezing,coughing,30
+can_opening,glass_breaking,30
+airplane,helicopter,30
+mouse_click,keyboard_typing,27
+crickets,chirping_birds,26
+crackling_fire,footsteps,25
+vacuum_cleaner,washing_machine,25
+water_drops,pouring_water,25
+wind,airplane,24
+can_opening,mouse_click,23
+washing_machine,engine,22
+wind,sea_waves,21
